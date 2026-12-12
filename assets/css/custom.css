@@ -72,3 +72,8 @@ header .college-note email { font-size: 12px; white-space: nowrap; }   /* the ad
 @media screen and (min-width: 961px) and (max-height: 676px) {
   header { position: absolute; }
 }
+
+/* Talks page: thumbnails are 16:9 title slides, shown whole (the theme's publication
+   thumbnails are a wider, cropped shape and get squeezed by the row) */
+.publications ol.bibliography li .abbr.talk-abbr { flex: 0 0 auto; height: auto; }
+.publications ol.bibliography li .teaser.talk-thumb { width: 208px; height: 117px; max-width: none; object-fit: cover; }
