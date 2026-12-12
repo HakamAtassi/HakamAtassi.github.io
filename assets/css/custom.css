@@ -51,7 +51,9 @@ header .social-icons a.email-icon sup {   /* footnote marker on the envelope, ke
   position: absolute; top: 6px; right: 3px;
   font: 400 10.5px/1 "Crimson Pro", serif; color: #595959;
 }
-header .visitor-map { margin: 16px auto 0; max-width: 232px !important; }
+/* The map loads late, so its box (232 x 145.72px, in the map's own blue) is held from the start and
+   nothing moves when it arrives. If the map script is blocked, its onerror handler removes the box. */
+header .visitor-map { margin: 16px auto 0; max-width: 232px !important; min-height: 145.72px; background: #2d78ad; }
 
 /* Footnotes: full-width rule, left-aligned notes;
    lettered sub-footnote indented under its parent */
