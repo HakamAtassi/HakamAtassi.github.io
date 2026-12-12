@@ -79,3 +79,53 @@ header .college-note email { font-size: 12px; white-space: nowrap; }   /* the ad
    thumbnails are a wider, cropped shape and get squeezed by the row) */
 .publications ol.bibliography li .abbr.talk-abbr { flex: 0 0 auto; height: auto; }
 .publications ol.bibliography li .teaser.talk-thumb { width: 208px; height: 117px; max-width: none; object-fit: cover; }
+
+/* Research interests: one line of items separated by dots */
+.interests .item { white-space: nowrap; }
+
+/* ---- Phones and narrow windows: the theme switches to a single column at 960px ---- */
+@media screen and (max-width: 960px) {
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+  /* Order: tabs, profile (photo, name, title, icons), the page's content, then the visitor map and the
+     footnotes. Otherwise the map and footnotes sit between the profile and the content and push every
+     page's content off the first screen. "display: contents" lets the profile's parts be ordered
+     individually. */
+  div.wrapper { display: flex; flex-direction: column; }
+  header { display: contents; }
+  section { order: 1; }
+  header .visitor-map { order: 2; width: 100%; margin-top: 4px; }
+  header .footnotes { order: 3; width: 100%; margin-bottom: 12px; }
+  footer { order: 4; }
+  header .social-icons { margin-bottom: 14px; }
+
+  .site-nav { text-align: center; }
+  .site-nav a { margin: 0 0.75em -1px; }
+}
+
+@media screen and (max-width: 960px) and (prefers-color-scheme: dark) {
+  /* The theme's divider lines above and below the content are near-white; match the site's other hairlines */
+  section { border-color: #3a3c4a; }
+}
+
+@media screen and (max-width: 359px) {
+  /* Smallest phones: keep the three tabs on one line */
+  .site-nav { font-size: 0.98rem; }
+  .site-nav a { margin: 0 0.4em -1px; }
+}
+
+@media screen and (max-width: 480px) {
+  /* One research interest per line, without the dots that would otherwise dangle at line ends */
+  .interests .item { display: block; }
+  .interests .sep { display: none; }
+
+  section ul { padding-left: 1.3em; }
+
+  /* Publications and talks: thumbnail across the full width, text lined up with the rest of the page,
+     and clear space between entries */
+  .publications ol.bibliography li { margin-bottom: 30px; }
+  .publications ol.bibliography li .pub-row > div { padding-left: 0 !important; padding-right: 0 !important; }
+  .publications ol.bibliography li .abbr { height: auto; }
+  .publications ol.bibliography li .teaser { width: 100%; max-width: 100%; height: auto; aspect-ratio: 270 / 123; margin-left: 0; }
+  .publications ol.bibliography li .teaser.talk-thumb { width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; }
+}
