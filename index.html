@@ -29,52 +29,32 @@
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/publications.css">
 
-  <style>
-    /* Orange accent labels (e.g. "Present:", "History:" in About Me) */
-    strong.accent-label { color: #c2410c; font-weight: 600; }
-    @media (prefers-color-scheme: dark) { strong.accent-label { color: #fb923c; } }
-  </style>
+  <link rel="stylesheet" href="./assets/css/custom.css">
 
 
 </head>
 
 <body>
+  <nav class="site-nav">
+    <a href="./" class="active">Home</a>
+    <a href="extracurriculars.html">Extracurriculars</a>
+  </nav>
   <div class="wrapper">
     <header>
 
-
       <a class="image avatar"><img src="./assets/img/avatar.png" alt="avatar" /></a>
-
 
       <h1>Hakam Atassi</h1>
 
+      <div class="affiliation">
+        DPhil Student, <a href="https://www.eng.ox.ac.uk/" rel="noopener"><autocolor>University of Oxford</autocolor></a><sup>1</sup>
+      </div>
 
-      <position style="font-size:1.10rem;">DPhil Student</position>
-      <br>
-
-
-      <a href="https://www.eng.ox.ac.uk/" rel="noopener">
-        <autocolor>University of Oxford</autocolor>
-      </a>
-      <br>
-      <a href="https://www.univ.ox.ac.uk/" rel="noopener">
-        <autocolor>University College</autocolor>
-      </a>
-      <br>
-
-
-      <email>hakam.atassi (at) eng.ox.ac.uk</email>
-
-
-      <br>
-      <br>
       <div class="social-icons">
 
         <a style="margin: 0 5px 0 0" href="https://scholar.google.com/citations?user=EWOxt40AAAAJ&hl=en">
           <i class="ai ai-google-scholar" style="font-size:1.2rem"></i>
         </a>
-
-
 
         <a style="margin: 0 5px 0 0" href="cv.html">
           <i class="ai ai-cv" style="font-size:1.3rem;"></i>
@@ -86,19 +66,29 @@
         </a>
         -->
 
-
-
         <a style="margin: 0 5px 0 0" href="https://ca.linkedin.com/in/atassih">
           <i class="fab fa-linkedin"></i>
         </a>
 
+        <a class="email-icon" style="margin: 0" href="#" title="hakam (dot) atassi (at) eng.ox.ac.uk" aria-label="Email"
+          onclick="location.href='mailto:'+['hakam.atassi','eng.ox.ac.uk'].join('@');return false;">
+          <i class="fas fa-envelope"></i><sup>2</sup>
+        </a>
 
       </div>
-      <br>
 
-      <div class="visitor-map" style="max-width: 100%; margin-top: 10px;">
+      <div class="visitor-map" style="max-width: 100%;">
         <script type="text/javascript" id="mapmyvisitors"
           src="https://mapmyvisitors.com/map.js?d=hJURyFUXTRDBYSuc7xc_CWtrMOMS56PFiKx53Vz0vU4&cl=ffffff&w=a"></script>
+      </div>
+
+      <div class="footnotes">
+      <p class="college-note"><sup>1</sup> Member of
+        <a href="https://en.wikipedia.org/wiki/University_College,_Oxford" rel="noopener">University College</a>,
+        one of Oxford's colleges<sup>a</sup>.</p>
+      <p class="college-note sub-note"><sup>a</sup> Oxford is a collegiate university. Besides their department, every
+        student belongs to a college: a self-governing community with its own housing, dining hall and library.</p>
+      <p class="college-note"><sup>2</sup> <email>hakam (dot) atassi (at) eng.ox.ac.uk</email></p>
       </div>
 
     </header>
@@ -107,9 +97,9 @@
       <h2 id="about-me">About Me</h2>
 
       <p>
-        <strong class="accent-label">Present:</strong> Hi, I'm Hakam. I'm currently pursuing a DPhil at the University of Oxford. My field of study is hardware architecture for high-performance
-        computing applications, with a special interest in advanced memory architectures for LLM serving
-        deployments.
+        <strong class="accent-label">Present:</strong> Hi, I'm Hakam. I'm currently pursuing a DPhil at the University of Oxford, advised by Dr. Amro Awad and
+        Dr. Noa Zilberman. My field of study is hardware architecture for high-performance computing applications, with a
+        special interest in advanced memory architectures for LLM serving deployments.
         <!-- TODO: maybe something about your goals, etc. -->
       </p>
 
