@@ -29,6 +29,12 @@
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/publications.css">
 
+  <style>
+    /* Orange accent labels (e.g. "Present:", "History:" in About Me) */
+    strong.accent-label { color: #c2410c; font-weight: 600; }
+    @media (prefers-color-scheme: dark) { strong.accent-label { color: #fb923c; } }
+  </style>
+
 
 </head>
 
@@ -101,26 +107,42 @@
       <h2 id="about-me">About Me</h2>
 
       <p>
-        Hi, I'm Hakam. I build hardware for High Performance Computing applications. I consequently write a lot
-        of very low level C and C++ to both tune and benchmark the
-        performance
-        of my custom hardware. 
-        
-        I have also recently taken an interest in building applications that aim to expose security vulnerabilities in hardware.
-
+        <strong class="accent-label">Present:</strong> Hi, I'm Hakam. I'm currently pursuing a DPhil at the University of Oxford. My field of study is hardware architecture for high-performance
+        computing applications, with a special interest in advanced memory architectures for LLM serving
+        deployments.
+        <!-- TODO: maybe something about your goals, etc. -->
       </p>
 
       <p>
-        I'm currently a DPhil student at University College, University of Oxford. Before that, I studied Computer Engineering at
-        McMaster University. During my co-op, I
-        interned at
-        The Six Semiconductor, where I was involved in the design and bring-up of an LPDDR5x PHY. During this
-        period, I was
-        also actively involved in research under Dr. Kazem Cheshmi in optimizing SPMM kernels. I have also been
-        supervised by
-        Dr. Nicola Nicolici
-        where I developed some understanding of Digital Communication Networks and Communication Protocols.
+        <strong class="accent-label">History:</strong> Before starting my DPhil, I studied Computer Engineering at McMaster University and the University of Toronto
+        (St. George). My bachelor's thesis was on the ground-up architecture and design of a superscalar out-of-order RISC-V core
+        implemented in Chisel and targeted at FPGAs (Zynq UltraScale+), as opposed to ASICs (e.g., BOOM/XiangShan-style cores). This project was supervised
+        by Dr. Nicola Nicolici. During my undergraduate studies, I also interned at The Six Semiconductor, where I was involved
+        in the design and bring-up of LPDDR5X physical layer chips.
+
+        <!--this is missing goals and a link to the project. -->
       </p>
+
+      <!--
+      OLD ABOUT ME TEXT (hidden, kept for reference)
+
+      <p>
+        Hi, I'm Hakam. I build hardware for High Performance Computing applications. I consequently write a lot
+        of very low level C and C++ to both tune and benchmark the performance of my custom hardware.
+        I have also recently taken an interest in building applications that aim to expose security vulnerabilities in hardware.
+      </p>
+
+      <p>
+        I'm currently a DPhil student at University College, University of Oxford. Before that, I studied Computer
+        Engineering at McMaster University. During my co-op, I interned at The Six Semiconductor, where I was involved
+        in the design and bring-up of an LPDDR5x PHY. During this period, I was also actively involved in research under
+        Dr. Kazem Cheshmi in optimizing SPMM kernels. I have also been supervised by Dr. Nicola Nicolici where I
+        developed some understanding of Digital Communication Networks and Communication Protocols.
+      </p>
+
+      Unfinished draft line:
+      I also interned at The Six Semiconductor, where I was involved in the design and bring up of an
+      -->
 
 
 
@@ -138,12 +160,12 @@
       <h2 id="news">News</h2>
 
       <ul>
-        <li><strong>[Dec. 2026]</strong> My paper on latency-tolerant High-Bandwidth Flash (HBF) for LLM inference
+        <li><strong class="accent-label">[Dec. 2026]</strong> My paper on latency-tolerant High-Bandwidth Flash (HBF) for LLM inference
           is now on arXiv.</li>
-        <li><strong>[Aug. 2026]</strong> My paper on hardware-managed High-Bandwidth Flash (HBF) for LLM inference
+        <li><strong class="accent-label">[Aug. 2026]</strong> My paper on hardware-managed High-Bandwidth Flash (HBF) for LLM inference
           has been published in IEEE CAL.</li>
-        <li><strong>[Dec. 2023]</strong> My paper on adapting CISC style structured SPMM kernels is now public.</li>
-        <li><strong>[Oct. 2023]</strong> Attended Micro 56</li>
+        <li><strong class="accent-label">[Dec. 2023]</strong> My paper on adapting CISC-style structured SPMM kernels is now public.</li>
+        <li><strong class="accent-label">[Oct. 2023]</strong> Attended MICRO-56.</li>
 
       </ul>
 
@@ -161,7 +183,7 @@
               <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
                 <div class="title"><a href="https://arxiv.org/html/2612.17137">Latency Tolerant Integration of
                     High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU</a></div>
-                <div class="author"><strong><u>Hakam Atassi</u></strong>, Noa Zilberman, Amro Awad
+                <div class="author"><strong class="accent-label"><u>Hakam Atassi</u></strong>, Noa Zilberman, Amro Awad
                 </div>
                 <div class="periodical"><em>arXiv preprint arXiv:2612.17137, 2026.</em>
                 </div>
@@ -184,7 +206,7 @@
               <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
                 <div class="title"><a href="https://doi.org/10.1109/LCA.2026.3723326">Hardware-Managed Heterogeneous
                     High-Bandwidth Memory and Flash in LLM Inference Systems</a></div>
-                <div class="author"><strong><u>Hakam Atassi</u></strong>, Noa Zilberman, Amro Awad
+                <div class="author"><strong class="accent-label"><u>Hakam Atassi</u></strong>, Noa Zilberman, Amro Awad
                 </div>
                 <div class="periodical"><em>IEEE Computer Architecture Letters <strong>(CAL)</strong>, vol. 25, no. 2,
                     2026.</em>
@@ -211,7 +233,7 @@
               <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
                 <div class="title"><a href="https://arxiv.org/">Adapting CISC Style Structured SPMM
                     Kernels for RVV 1.0</a></div>
-                <div class="author"><strong><u>Hakam Atassi</u></strong>
+                <div class="author"><strong class="accent-label"><u>Hakam Atassi</u></strong>
                 </div>
                 <!--
                 <div class="periodical"><em>International Conference on Medical Image Computing and Computer-Assisted
